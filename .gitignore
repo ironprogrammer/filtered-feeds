@@ -1,0 +1,5 @@
+/node_modules/
+.DS_Store
+*.log
+
+# build/ is intentionally committed so the plugin runs without a build step.

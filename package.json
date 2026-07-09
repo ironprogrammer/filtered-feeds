@@ -1,0 +1,17 @@
+{
+  "name": "filtered-feeds",
+  "version": "1.0.0",
+  "description": "Admin UI for the Filtered Feeds plugin.",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  },
+  "dependencies": {
+    "@wordpress/dataviews": "^17.1.0",
+    "@wordpress/icons": "^15.1.0"
+  }
+}
