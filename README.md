@@ -73,20 +73,30 @@ Rewrite rules are flushed automatically when the path changes.
 
 ## Installation
 
-1. Copy the `filtered-feeds` directory into `wp-content/plugins/` (or install the
-   packaged zip).
+1. Download `filtered-feeds.zip` from the
+   [latest release](https://github.com/ironprogrammer/filtered-feeds/releases)
+   and install it via **Plugins → Add New → Upload Plugin** (the zip already
+   contains the compiled admin app).
 2. Activate **Filtered Feeds** in Plugins.
 3. Go to **Settings → Filtered Feeds**, add a feed, and subscribe your reader to
    the generated URL.
 
-The build output in `build/` is committed, so no build step is needed to run the
-plugin from a release. To develop the admin UI:
+## Development
+
+The admin UI is a React (DataViews) app built with `@wordpress/scripts`. The
+compiled `build/` directory is **not** committed — build it before running the
+plugin from a source checkout:
 
 ```bash
 npm install
 npm run build     # production build
 npm run start     # watch mode
 ```
+
+Release zips are produced automatically: pushing a `v*` tag runs
+[`.github/workflows/release.yml`](.github/workflows/release.yml), which builds
+the app, packages the plugin with `wp-scripts plugin-zip`, and attaches the zip
+to a GitHub Release.
 
 ## Architecture
 

@@ -1,0 +1,12 @@
+# Paths excluded from the distributed plugin zip (wp-scripts plugin-zip).
+# Everything not listed here is included — notably build/, which is the
+# compiled admin app the plugin ships and runs from.
+/.git
+/.github
+/.gitignore
+/.distignore
+/node_modules
+/src
+/package.json
+/package-lock.json
+/webpack.config.js
